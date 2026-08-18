@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.superpowers/
+
+# 原始模拟数据与标准答案由 python -m src.simulate.generate 重新生成，不提交
+data/raw/
+data/ground_truth/
+# DuckDB 仓库由 python -m src.warehouse.build_warehouse 重新生成，不提交
+data/*.duckdb
+data/*.duckdb.wal
+# data/sample/ 与 outputs/ 需要提交（不要忽略）
