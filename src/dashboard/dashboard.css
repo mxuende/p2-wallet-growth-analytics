@@ -1,0 +1,108 @@
+/* Aurora Wallet 增长看板的样式。颜色按 dataviz 规范的参考色板：浅色/深色各自选定，不是自动反色。
+   图表只用"角色"变量（--s1、--muted……），换主题只改这里。 */
+.viz-root {
+  color-scheme: light;
+  --page: #f9f9f9; --surface: #ffffff; --text: #191919; --text2: #666666;
+  --grid: #e7e7e7; --axis: #c2c2c2; --border: rgba(11,11,11,0.10);
+  --s1: #257de0; --s2: #f47230; --muted: #b4b4b4; --band: rgba(25,25,25,0.06);
+  --good-text: #006c10; --bad-text: #b42318; --critical: #dc3c3d; --warning: #fbb315;
+  --seq-lo: #cce3fd; --seq-hi: #0e3d7e; --na: #f0f0f0;
+  --badge-bg: #fff4e5; --badge-text: #8a4b00;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .viz-root {
+    color-scheme: dark;
+    --page: #0b0b0b; --surface: #191919; --text: #efefef; --text2: #9c9c9c;
+    --grid: #303030; --axis: #474747; --border: rgba(255,255,255,0.10);
+    --s1: #338ced; --s2: #e76624; --muted: #5c5c5c; --band: rgba(255,255,255,0.07);
+    --good-text: #53c556; --bad-text: #f08b8b; --critical: #dc3c3d; --warning: #fbb315;
+    --seq-lo: #16263b; --seq-hi: #84b9f3; --na: #262626;
+    --badge-bg: #3a2a12; --badge-text: #ffd08a;
+  }
+}
+:root[data-theme="dark"] .viz-root {
+  color-scheme: dark;
+  --page: #0b0b0b; --surface: #191919; --text: #efefef; --text2: #9c9c9c;
+  --grid: #303030; --axis: #474747; --border: rgba(255,255,255,0.10);
+  --s1: #338ced; --s2: #e76624; --muted: #5c5c5c; --band: rgba(255,255,255,0.07);
+  --good-text: #53c556; --bad-text: #f08b8b; --critical: #dc3c3d; --warning: #fbb315;
+  --seq-lo: #16263b; --seq-hi: #84b9f3; --na: #262626;
+  --badge-bg: #3a2a12; --badge-text: #ffd08a;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+.viz-root {
+  background: var(--page); color: var(--text); min-height: 100vh;
+  font-family: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+  font-size: 14px; line-height: 1.5; padding: 24px 28px 40px;
+}
+.wrap { max-width: 1280px; margin: 0 auto; }
+header.top { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+h1 { font-size: 22px; font-weight: 600; margin: 0 0 4px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.badge { font-size: 12px; font-weight: 600; padding: 2px 10px; border-radius: 999px;
+  background: var(--badge-bg); color: var(--badge-text); border: 1px solid var(--border); }
+.sub { color: var(--text2); margin: 0; }
+.notice { margin: 14px 0 22px; padding: 10px 14px; border-radius: 8px; background: var(--surface);
+  border: 1px solid var(--border); color: var(--text2); }
+.notice strong { color: var(--text); }
+button.theme { font: inherit; font-size: 13px; color: var(--text); background: var(--surface);
+  border: 1px solid var(--border); border-radius: 8px; padding: 6px 12px; cursor: pointer; }
+button.theme:focus-visible, .mark:focus-visible { outline: 2px solid var(--s1); outline-offset: 2px; }
+
+h2 { font-size: 16px; font-weight: 600; margin: 28px 0 10px; }
+.grid { display: grid; gap: 16px; }
+.cols-2 { grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px 12px;
+  min-width: 0; }
+.card h3 { font-size: 15px; font-weight: 600; margin: 0 0 2px; }
+.takeaway { margin: 2px 0 10px; color: var(--text); }
+.caveat { margin: 6px 0 0; color: var(--text2); font-size: 12.5px; }
+.chart { width: 100%; position: relative; }
+.chart svg { display: block; overflow: visible; }
+.legend { display: flex; gap: 14px; flex-wrap: wrap; color: var(--text2); font-size: 12.5px; margin: 0 0 6px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.key-line { width: 16px; height: 2px; border-radius: 1px; display: inline-block; }
+.key-dash { width: 16px; height: 0; border-top: 1.5px dashed var(--text2); display: inline-block; }
+.key-rect { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+
+/* KPI */
+.kpis { display: grid; grid-template-columns: minmax(280px, 1.4fr) repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+.tile { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; min-width: 0; }
+.tile .label { color: var(--text2); font-size: 13px; }
+.tile .value { font-size: 26px; font-weight: 600; margin-top: 2px; }
+.tile.hero .value { font-size: 52px; line-height: 1.1; }
+.tile .delta { font-size: 13px; margin-top: 2px; color: var(--text2); }
+.tile .delta.up { color: var(--good-text); }
+.tile .note { font-size: 12px; color: var(--text2); margin-top: 4px; }
+
+/* 文字与表格 */
+details.table-view { margin-top: 8px; }
+details.table-view summary { cursor: pointer; color: var(--text2); font-size: 12.5px; }
+.table-scroll { max-height: 260px; overflow: auto; margin-top: 6px; }
+table { border-collapse: collapse; width: 100%; font-size: 12.5px; }
+th, td { text-align: right; padding: 4px 8px; border-bottom: 1px solid var(--grid); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; }
+th { color: var(--text2); font-weight: 600; position: sticky; top: 0; background: var(--surface); }
+td { font-variant-numeric: tabular-nums; }
+.alerts td.flag { color: var(--bad-text); font-weight: 600; }
+footer { margin-top: 30px; color: var(--text2); font-size: 12.5px; }
+footer p { margin: 4px 0; }
+
+/* 图表元素 */
+.tick { fill: var(--text2); font-size: 11.5px; font-variant-numeric: tabular-nums; }
+.label-text { fill: var(--text); font-size: 12px; }
+.label-sub { fill: var(--text2); font-size: 11.5px; }
+/* 数值标签带一圈表面色描边：压在参考线、网格线上时仍然清楚 */
+.label-sub, .ref-text { paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round; }
+.ref-text { fill: var(--text2); font-size: 11.5px; }
+.mark { cursor: default; }
+.mark:hover, .mark:focus { opacity: 0.8; }
+#tip { position: fixed; pointer-events: none; z-index: 10; background: var(--surface); color: var(--text);
+  border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; font-size: 12.5px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12); display: none; min-width: 140px; }
+#tip .t-head { color: var(--text2); margin-bottom: 4px; }
+#tip .t-row { display: flex; align-items: center; gap: 8px; }
+#tip .t-row b { font-weight: 600; margin-right: auto; }
+#tip .t-name { color: var(--text2); }
+@media (forced-colors: active) { .key-line, .key-rect { forced-color-adjust: none; } }

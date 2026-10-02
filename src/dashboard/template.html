@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Wallet 增长看板（模拟数据）</title>
+<!-- 本文件由 python run_all.py（src/dashboard/build_dashboard.py）自动生成：单文件、无外部依赖，双击即可在浏览器打开。
+     数据以 JSON 内嵌在下方 <script id="dashboard-data">；KPI 和结论文字里的数字全部来自 outputs/tables/key_numbers.csv。 -->
+<style>
+/*__CSS__*/
+</style>
+</head>
+<body>
+<div class="viz-root">
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1>Aurora Wallet 增长看板 <span class="badge">模拟数据</span></h1>
+      <p class="sub" id="subtitle"></p>
+    </div>
+    <button class="theme" id="theme-btn" type="button" aria-label="切换浅色/深色">主题：跟随系统</button>
+  </header>
+  <p class="notice" id="notice"></p>
+
+  <h2>核心指标</h2>
+  <section class="kpis" id="kpis" aria-label="核心指标"></section>
+
+  <h2>趋势：北极星 WATU 与日活</h2>
+  <div class="grid cols-2">
+    <article class="card"><h3>周活跃交易用户 WATU（北极星）与周活跃 WAU</h3>
+      <p class="takeaway" id="t-weekly"></p><div class="legend" id="lg-weekly"></div><div class="chart" id="c-weekly"></div></article>
+    <article class="card"><h3>日活 DAU 与 7 日均线</h3>
+      <p class="takeaway" id="t-daily"></p><div class="legend" id="lg-daily"></div><div class="chart" id="c-daily"></div></article>
+  </div>
+
+  <h2>激活与留存</h2>
+  <div class="grid cols-2">
+    <article class="card"><h3>激活漏斗：开始注册 → 7 天内首笔交易</h3>
+      <p class="takeaway" id="t-funnel"></p><div class="chart" id="c-funnel"></div></article>
+    <article class="card"><h3>周 cohort 留存热力图（D1 / D7 / D14 / D30）</h3>
+      <p class="takeaway" id="t-retention"></p><div class="legend" id="lg-retention"></div><div class="chart" id="c-retention"></div></article>
+  </div>
+
+  <h2>渠道质量</h2>
+  <div class="grid cols-2">
+    <article class="card"><h3>LTV / CAC：30 天窗口 vs 90 天窗口</h3>
+      <p class="takeaway" id="t-channels"></p><div class="legend" id="lg-channels"></div><div class="chart" id="c-channels"></div>
+      <p class="caveat" id="cv-channels"></p></article>
+    <article class="card"><h3>渠道质量信号（90 天 cohort）</h3>
+      <p class="takeaway" id="t-quality"></p><div id="c-quality"></div></article>
+  </div>
+
+  <h2>版本监控告警</h2>
+  <article class="card"><h3>每日注册完成率 × 系统 × 注册方式（滞后基线：14–42 天前）</h3>
+    <p class="takeaway" id="t-monitor"></p><div class="legend" id="lg-monitor"></div>
+    <div class="grid cols-2" id="c-monitor"></div>
+    <div id="c-alerts"></div>
+    <p class="caveat" id="cv-monitor"></p></article>
+
+  <h2>召回实验：推送 + 跨链手续费减免券</h2>
+  <div class="grid cols-2">
+    <article class="card"><h3>14 天回流提升（实验组 − 对照组），按价值层</h3>
+      <p class="takeaway" id="t-uplift"></p><div class="legend" id="lg-uplift"></div><div class="chart" id="c-uplift"></div></article>
+    <article class="card"><h3>每多召回 1 人的券成本 vs 拉 1 个新用户的 CAC</h3>
+      <p class="takeaway" id="t-cost"></p><div class="legend" id="lg-cost"></div><div class="chart" id="c-cost"></div>
+      <p class="caveat" id="cv-cost"></p></article>
+  </div>
+
+  <footer id="footer"></footer>
+</div>
+</div>
+<div id="tip" role="tooltip"></div>
+<script id="dashboard-data" type="application/json">/*__DATA__*/</script>
+<script>
+/*__JS__*/
+</script>
+</body>
+</html>
