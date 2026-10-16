@@ -1,0 +1,14 @@
+user_id,experiment_id,exp_group,assigned_ts,value_tier,coupon_value_usd,coupon_redeemed_ts
+100017,recall_bridge_coupon_2026_05,control,2026-05-15 00:00:00,low,0.0,
+100075,recall_bridge_coupon_2026_05,treatment,2026-05-15 00:00:00,low,5.0,
+100118,recall_bridge_coupon_2026_05,treatment,2026-05-15 00:00:00,low,5.0,
+100210,recall_bridge_coupon_2026_05,control,2026-05-15 00:00:00,low,0.0,
+100442,recall_bridge_coupon_2026_05,treatment,2026-05-15 00:00:00,low,5.0,
+100916,recall_bridge_coupon_2026_05,control,2026-05-15 00:00:00,low,0.0,
+106584,recall_bridge_coupon_2026_05,control,2026-05-15 00:00:00,high,0.0,
+109582,recall_bridge_coupon_2026_05,control,2026-05-15 00:00:00,low,0.0,
+114951,recall_bridge_coupon_2026_05,control,2026-05-15 00:00:00,mid,0.0,
+124956,recall_bridge_coupon_2026_05,treatment,2026-05-15 00:00:00,high,5.0,
+133103,recall_bridge_coupon_2026_05,control,2026-05-15 00:00:00,low,0.0,
+133926,recall_bridge_coupon_2026_05,treatment,2026-05-15 00:00:00,mid,5.0,
+137092,recall_bridge_coupon_2026_05,treatment,2026-05-15 00:00:00,low,5.0,2026-05-15 07:52:26

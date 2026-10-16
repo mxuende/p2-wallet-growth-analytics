@@ -1,0 +1,21 @@
+user_id,register_ts,signup_method,channel,country_tier,device_os,app_version_at_signup,acquisition_cost_usd,register_complete_ts,is_registered
+100017,2026-01-01 02:38:34,email,organic,T2,iOS,3.0.0,0.0,2026-01-01 02:40:08,true
+100075,2026-01-01 08:02:57,email,app_store_search,T3,Android,3.0.0,2.43,2026-01-01 08:04:31,true
+100118,2026-01-01 11:02:07,phone,paid_social,T2,Android,3.0.0,5.09,2026-01-01 11:04:33,true
+100210,2026-01-01 17:20:19,email,airdrop_campaign,T2,Android,3.0.0,1.12,2026-01-01 17:22:23,true
+100442,2026-01-02 15:43:35,phone,referral,T2,iOS,3.0.0,3.17,2026-01-02 15:45:09,true
+100916,2026-01-04 10:28:54,phone,kol,T2,Android,3.0.0,6.42,2026-01-04 10:31:23,true
+106584,2026-01-22 13:48:25,email,airdrop_campaign,T2,Android,3.0.1,1.95,2026-01-22 13:51:00,true
+109582,2026-01-29 09:03:08,phone,airdrop_campaign,T1,iOS,3.0.1,0.87,2026-01-29 09:04:46,true
+112390,2026-02-04 11:58:46,phone,airdrop_campaign,T2,iOS,3.0.1,1.05,,false
+114951,2026-02-09 15:56:06,phone,airdrop_campaign,T2,Android,3.0.1,1.6,2026-02-09 15:58:16,true
+124956,2026-03-12 16:39:53,phone,app_store_search,T2,iOS,3.1.0,3.25,2026-03-12 16:42:09,true
+133103,2026-04-08 12:29:02,phone,organic,T2,Android,3.2.0,0.0,2026-04-08 12:33:08,true
+133926,2026-04-11 02:44:17,email,airdrop_campaign,T3,Android,3.2.0,1.09,2026-04-11 02:46:26,true
+134703,2026-04-13 14:42:13,phone,paid_social,T3,Android,3.2.0,8.38,,false
+137092,2026-04-20 18:09:58,phone,airdrop_campaign,T2,Android,3.2.1,1.26,2026-04-20 18:13:32,true
+143231,2026-05-07 12:32:30,email,referral,T1,iOS,3.2.1,5.97,2026-05-07 12:34:27,true
+149814,2026-05-19 21:19:02,phone,organic,T3,Android,3.2.1,0.0,2026-05-19 21:21:14,true
+151890,2026-05-23 18:24:05,phone,kol,T2,iOS,3.3.0,8.1,2026-05-23 18:25:41,true
+156567,2026-06-01 11:11:33,phone,app_store_search,T2,Android,3.3.0,2.19,2026-06-01 11:13:29,true
+162185,2026-06-17 10:45:57,phone,paid_social,T3,Android,3.3.1,5.15,2026-06-17 10:49:14,true
