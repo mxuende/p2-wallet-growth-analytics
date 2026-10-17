@@ -1,0 +1,16 @@
+metric,value,unit,note
+window_days,11.0,天,告警段长度（含首尾）
+affected_started,1160.0,人,窗口内该分组开始注册的人（都暴露在 bug 下）
+users_with_otp_failure,621.0,人,窗口内至少失败过一次验证码的人
+completion_rate_baseline,0.872697,比例,前后各 14 天
+completion_rate_window,0.613793,比例,事故窗口
+d1_per_registered_baseline,0.351631,比例,注册成功者的 D1
+d1_per_registered_window,0.227528,比例,注册成功者的 D1
+d1_per_start_baseline,0.306868,比例,D1 活跃 / 开始注册
+d1_per_start_window,0.139655,比例,D1 活跃 / 开始注册
+lost_registrations,300.328308,人,按基线完成率应注册 − 实际注册
+lost_d1_users,193.966499,人,按基线 D1/开始注册 应有 − 实际
+lost_d1_users_ci_low,163.904314,人,95% CI 下限
+lost_d1_users_ci_high,224.028684,人,95% CI 上限
+lost_d1_users_did,200.985495,人,双重差分：再扣掉其他分组同期的变化（排除季节/大盘因素）
+others_d1_per_start_change_pp,0.605086,pp,其他分组同期变化（对照）

@@ -1,0 +1,5 @@
+quantity,estimate,truth,note,bias_pp
+naive_gap_pp,28.304641,28.305,直接对比 vs 真实直接差距,-0.000359
+adjusted_pre_att_pp,27.746019,9.18,只控制画像变量 vs 真实因果效应,18.566019
+adjusted_att_pp,21.318301,9.18,再控制早期投入度 vs 真实因果效应,12.138301
+true_selection_pp,,19.125,真值：直接差距里属于选择偏差的部分,

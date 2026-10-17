@@ -1,0 +1,3 @@
+split,n_rows,latest_feature_ts,earliest_label_start,latest_label_end,rows_with_feature_after_label_start
+train,39710,2026-03-31 23:59:59,2026-02-15,2026-04-20,0
+test,16442,2026-05-31 23:59:59,2026-06-01,2026-06-20,0

@@ -1,0 +1,3 @@
+rule,rule_cn,confirm_date,confirm_day_of_incident,window_days,avoidable_days,lost_d1_users_total,avoidable_lost_d1_users,avoidable_share,false_alarms_outside_incident,checks_outside_incident
+three_alert_days,累计 3 个告警日（z ≤ -3）,2026-04-10,3,11,8,193.966499,150.144389,0.774074,0,547
+fast_path,单日 z ≤ -6 立即确认,2026-04-08,1,11,10,193.966499,178.438526,0.919945,0,547

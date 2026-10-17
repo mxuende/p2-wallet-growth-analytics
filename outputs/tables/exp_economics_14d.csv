@@ -1,0 +1,5 @@
+value_tier,n_treatment,coupon_cost_total_usd,coupon_cost_per_treated_usd,redeem_rate_treatment,incr_gross_fee_per_treated_usd,incr_net_fee_per_treated_usd,incr_net_fee_ci_low,incr_net_fee_ci_high,incr_net_fee_total_usd,roi,incremental_returners,cost_per_incremental_returner_usd
+high,1195,427.4481,0.357697,0.182427,0.449201,0.091504,-0.26928,0.452288,109.347377,0.255814,63.51417,6.729964
+mid,1243,121.8362,0.098018,0.094932,0.099955,0.001938,-0.003673,0.007548,2.408409,0.019768,75.901836,1.605181
+low,9032,148.1872,0.016407,0.012068,0.023488,0.007081,0.000912,0.01325,63.955503,0.431586,26.612801,
+all,11470,697.4715,0.060808,0.038797,0.0735,0.012691,-0.026649,0.052032,145.570715,0.208712,157.805931,4.419805

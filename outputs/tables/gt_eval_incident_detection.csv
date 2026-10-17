@@ -1,0 +1,8 @@
+item,estimate,truth,lag_days,match
+start_date,2026-04-08,2026-04-08 10:00,0.0,True
+end_date,2026-04-18,2026-04-18 10:00,0.0,True
+device_os,Android,Android,,True
+signup_method,phone,phone,,True
+app_version,3.2.0,3.2.0,,True
+funnel_step,otp_sent → otp_verified,otp_sent → otp_verified,,True
+error_code,SMS_OTP_TIMEOUT,SMS_OTP_TIMEOUT,,True

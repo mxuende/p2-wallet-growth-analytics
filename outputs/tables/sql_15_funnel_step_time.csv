@@ -1,0 +1,6 @@
+from_step,to_step,users,median_minutes,p90_minutes,median_hours
+register_start,otp_verified,59004,1.08,1.58,0.02
+otp_verified,register_complete,57260,0.92,1.38,0.02
+register_complete,wallet_created,54585,0.15,0.23,0.0
+wallet_created,first_deposit,15730,102.98,5207.63,1.72
+first_deposit,first_trade,7313,4.25,5746.41,0.07

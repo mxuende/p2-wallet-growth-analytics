@@ -1,0 +1,274 @@
+metric,value,unit,source_file,note
+churn_k_days,19,天,outputs/tables/churn_k_selection.csv,流失定义：连续 k 天没有 app_open
+churn_k_p_return_14d,0.1954,比例,outputs/tables/churn_k_selection.csv,沉默满 k 天后 14 天内自然回流的比例
+churn_k_threshold,0.2,比例,outputs/tables/churn_k_selection.csv,业务规则：回流率低于该阈值的最小 k
+churn_knee_k_range30,10,天,outputs/tables/churn_k_selection.csv,拐点法（只看 k≤30）
+churn_knee_k_range60,16,天,outputs/tables/churn_k_selection.csv,拐点法（只看 k≤60）：拐点随范围移动
+churn_k_experiment_rule_p_return,0.1776,比例,outputs/tables/churn_k_selection.csv,召回实验入组规则（21 天）对应的 14 天回流率
+incident_detect_start,2026-04-08,日期,outputs/tables/incident_detection.csv,注册完成率监控首次告警日（UTC）
+incident_detect_end,2026-04-18,日期,outputs/tables/incident_detection.csv,告警段最后一天（UTC）
+incident_alert_days,11,天,outputs/tables/incident_detection.csv,Android/手机号格子连续告警天数
+incident_window_days,11,天,outputs/tables/incident_impact.csv,事故窗口长度
+incident_affected_started,1160,人,outputs/tables/incident_impact.csv,窗口内该格子开始注册的人
+incident_users_otp_failure,621,人,outputs/tables/incident_impact.csv,窗口内至少失败一次验证码的人
+incident_completion_rate_baseline,0.872697,比例,outputs/tables/incident_impact.csv,注册完成率（前后各 14 天）
+incident_completion_rate_window,0.613793,比例,outputs/tables/incident_impact.csv,注册完成率（事故窗口）
+incident_d1_registered_baseline,0.351631,比例,outputs/tables/incident_impact.csv,注册成功者 D1（基线）
+incident_d1_registered_window,0.227528,比例,outputs/tables/incident_impact.csv,注册成功者 D1（事故窗口）
+incident_d1_per_start_baseline,0.306868,比例,outputs/tables/incident_impact.csv,D1 活跃/开始注册（基线）
+incident_d1_per_start_window,0.139655,比例,outputs/tables/incident_impact.csv,D1 活跃/开始注册（事故窗口）
+incident_lost_registrations,300.328308,人,outputs/tables/incident_impact.csv,少注册的人（反事实基线）
+incident_lost_d1_users,193.966499,人,outputs/tables/incident_impact.csv,少了的 D1 活跃新用户（反事实基线）
+incident_lost_d1_users_ci_low,163.904314,人,outputs/tables/incident_impact.csv,95% CI 下限
+incident_lost_d1_users_ci_high,224.028684,人,outputs/tables/incident_impact.csv,95% CI 上限
+incident_lost_d1_users_did,200.985495,人,outputs/tables/incident_impact.csv,双重差分口径
+incident_otp_verify_rate_baseline,0.94685,比例,outputs/tables/incident_funnel.csv,请求验证码 → 验证通过（基线）
+incident_otp_verify_rate_window,0.657706,比例,outputs/tables/incident_funnel.csv,请求验证码 → 验证通过（事故窗口）
+incident_sms_timeout_per_100,70,次/百人,outputs/tables/incident_error_codes.csv,事故窗口每 100 个开始注册者的 SMS_OTP_TIMEOUT 失败次数（基线为 0）
+incident_overall_d1_change_pp,-5.099055,pp,outputs/tables/incident_drill_path.csv,全体新用户 D1/开始注册 的变化（下钻起点）
+market_shock_start,2026-03-09,日期,outputs/tables/market_shock_window.csv,市场指数 7 日跌幅最大的一周的起点
+market_shock_index_7d_change_pct,-28.217504,%,outputs/tables/market_shock_window.csv,该周市场指数 7 日涨跌
+market_shock_dau_change_pct,-30.963998,%,outputs/tables/market_shock_behavior.csv,DAU 变化（vs 前 14 天日均）
+market_shock_deposit_per_dau_change_pct,-46.861686,%,outputs/tables/market_shock_behavior.csv,人均充值笔数变化
+market_shock_withdraw_per_dau_change_pct,152.909174,%,outputs/tables/market_shock_behavior.csv,人均提现笔数变化
+market_shock_sig_drop_share,1,比例,outputs/tables/shock_vs_incident_breadth.csv,大跌周 DAU 显著下降的分组占比
+market_shock_segment_change_min,-42.897014,%,outputs/tables/shock_vs_incident_breadth.csv,分组 DAU 变化最小值
+market_shock_segment_change_max,-22.786833,%,outputs/tables/shock_vs_incident_breadth.csv,分组 DAU 变化最大值
+incident_cells_sig_drop_share,0.25,比例,outputs/tables/shock_vs_incident_breadth.csv,版本事故：新用户 D1 显著下降的格子占比
+market_shock_cells_sig_drop_share,0.75,比例,outputs/tables/shock_vs_incident_breadth.csv,大跌周：同一指标（新用户 D1/开始注册）同四个格子中显著下降的占比
+incident_confirm_day_3day_rule,3,天,outputs/tables/incident_response_scenarios.csv,普通规则（累计 3 个告警日）在事故第几天确认
+incident_avoidable_share_3day_rule,0.774074,比例,outputs/tables/incident_response_scenarios.csv,普通规则：确认后次日回滚可避免的 D1 损失占比（按每天实际损失加总，非均匀假设）
+incident_avoidable_d1_3day_rule,150.144389,人,outputs/tables/incident_response_scenarios.csv,普通规则：可避免的 D1 活跃新用户损失
+incident_confirm_day_fast_path,1,天,outputs/tables/incident_response_scenarios.csv,快速通道（单日 z ≤ −6）在事故第几天确认
+incident_avoidable_share_fast_path,0.919945,比例,outputs/tables/incident_response_scenarios.csv,快速通道：可避免的 D1 损失占比
+incident_avoidable_d1_fast_path,178.438526,人,outputs/tables/incident_response_scenarios.csv,快速通道：可避免的 D1 活跃新用户损失
+incident_fast_path_false_alarms,0,次,outputs/tables/incident_response_scenarios.csv,快速通道在事故之外的历史检查中触发次数（误报）
+incident_checks_outside,547,次,outputs/tables/incident_response_scenarios.csv,事故之外的历史每日检查次数（格子 × 天）
+gt2_detect_lag_days,0,天,outputs/tables/gt_eval_incident_detection.csv,真值对照：检出日 − 真实发布日
+gt6_window_start_error_days,0,天,outputs/tables/gt_eval_market_shock.csv,真值对照：找到的大跌周起点误差
+channel_cohort_cutoff,2026-04-02,日期,outputs/tables/channel_ltv_cac_90d.csv,90 天窗口完整可见的最晚注册日
+ltv90_cac_referral,2.195836,倍,outputs/tables/channel_ltv_cac_90d.csv,referral：90 天净手续费 / CAC
+ltv90_cac_kol,2.118232,倍,outputs/tables/channel_ltv_cac_90d.csv,kol：90 天净手续费 / CAC
+ltv90_cac_app_store,1.993423,倍,outputs/tables/channel_ltv_cac_90d.csv,app_store_search：90 天净手续费 / CAC
+ltv90_cac_airdrop,1.417902,倍,outputs/tables/channel_ltv_cac_90d.csv,airdrop_campaign：90 天净手续费 / CAC
+ltv90_cac_paid_social,0.823922,倍,outputs/tables/channel_ltv_cac_90d.csv,paid_social：90 天净手续费 / CAC
+cac_airdrop,1.339111,USD/人,outputs/tables/channel_ltv_cac_90d.csv,airdrop_campaign：每个注册用户的 CAC
+ltv90_airdrop,1.898728,USD/人,outputs/tables/channel_ltv_cac_90d.csv,airdrop_campaign：90 天人均净手续费
+d30_airdrop,0.045099,比例,outputs/tables/channel_ltv_cac_90d.csv,airdrop_campaign：D30 留存
+netdep90_airdrop,179.916739,USD/人,outputs/tables/channel_ltv_cac_90d.csv,airdrop_campaign：90 天人均净充值
+quick_cashout_airdrop,0.270973,比例,outputs/tables/channel_quality_signals.csv,airdrop_campaign：充值者中 30 天内提走 ≥80% 的比例
+gone_after_d7_airdrop,0.583144,比例,outputs/tables/channel_quality_signals.csv,airdrop_campaign：第 8–29 天再没打开的比例
+cac_paid_social,7.233877,USD/人,outputs/tables/channel_ltv_cac_90d.csv,paid_social：每个注册用户的 CAC
+ltv90_paid_social,5.960153,USD/人,outputs/tables/channel_ltv_cac_90d.csv,paid_social：90 天人均净手续费
+d30_paid_social,0.085847,比例,outputs/tables/channel_ltv_cac_90d.csv,paid_social：D30 留存
+netdep90_paid_social,572.140478,USD/人,outputs/tables/channel_ltv_cac_90d.csv,paid_social：90 天人均净充值
+quick_cashout_paid_social,0.112199,比例,outputs/tables/channel_quality_signals.csv,paid_social：充值者中 30 天内提走 ≥80% 的比例
+gone_after_d7_paid_social,0.451886,比例,outputs/tables/channel_quality_signals.csv,paid_social：第 8–29 天再没打开的比例
+cac_kol,10.003808,USD/人,outputs/tables/channel_ltv_cac_90d.csv,kol：每个注册用户的 CAC
+ltv90_kol,21.190383,USD/人,outputs/tables/channel_ltv_cac_90d.csv,kol：90 天人均净手续费
+d30_kol,0.179298,比例,outputs/tables/channel_ltv_cac_90d.csv,kol：D30 留存
+netdep90_kol,1592.43114,USD/人,outputs/tables/channel_ltv_cac_90d.csv,kol：90 天人均净充值
+quick_cashout_kol,0.083263,比例,outputs/tables/channel_quality_signals.csv,kol：充值者中 30 天内提走 ≥80% 的比例
+gone_after_d7_kol,0.304471,比例,outputs/tables/channel_quality_signals.csv,kol：第 8–29 天再没打开的比例
+budget_moved_per_30d,5083.371196,USD/30天,outputs/tables/channel_budget_scenario.csv,从社媒投放挪出的预算（一半）
+budget_gain_eff100,6463.439393,USD,outputs/tables/channel_budget_scenario.csv,边际回报不递减时的 90 天净手续费变化
+budget_gain_eff70,3267.916705,USD,outputs/tables/channel_budget_scenario.csv,边际回报打 7 折
+budget_gain_eff50,1137.568246,USD,outputs/tables/channel_budget_scenario.csv,边际回报打 5 折
+budget_break_even_efficiency,0.393204,比例,outputs/tables/channel_budget_scenario.csv,低于这个边际回报折扣，挪预算不划算
+gt3_ltv_cac_max_abs_error,0.019922,倍,outputs/tables/gt_eval_channel_summary.csv,真值对照：LTV90/CAC 最大绝对误差
+gt3_rank_agreement,1,比例,outputs/tables/gt_eval_channel_summary.csv,真值对照：渠道排名一致的比例
+aha_rate,0.072562,比例,outputs/tables/activation_models.csv,72 小时内完成 首充+生物识别+恢复备份 的比例
+aha_d30,0.356263,比例,outputs/tables/activation_models.csv,aha 组 D30
+non_aha_d30,0.073216,比例,outputs/tables/activation_models.csv,非 aha 组 D30
+aha_naive_gap_pp,28.304641,pp,outputs/tables/activation_models.csv,直接对比的 D30 差距
+aha_adjusted_pre_att_pp,27.746019,pp,outputs/tables/activation_models.csv,控制画像变量后的 ATT
+aha_adjusted_att_pp,21.318301,pp,outputs/tables/activation_models.csv,再控制早期投入度后的 ATT（仍不是因果效应）
+aha_adjusted_odds_ratio,3.779228,倍,outputs/tables/activation_models.csv,控制后的几率比
+aha_bio_backup_only_d30,0.167239,比例,outputs/tables/activation_combos.csv,只做生物识别+恢复备份的 D30
+aha_none_d30,0.033399,比例,outputs/tables/activation_combos.csv,一件都没做的 D30
+aha_exp_n_per_arm,13971,人,outputs/tables/activation_experiment_design.csv,引导实验示例情景（完成率 +10pp、因果效应 10pp，三档中的中间档，不是效应预估）每组样本量
+aha_exp_days_needed,90,天,outputs/tables/activation_experiment_design.csv,示例情景下按当前日新增注册需要的实验天数
+gt1_true_causal_att_pp,9.18,pp,outputs/tables/gt_eval_activation.csv,真值：aha 的真实因果效应
+gt1_adjusted_bias_pp,12.138301,pp,outputs/tables/gt_eval_activation.csv,真值对照：回归估计的残余偏差
+gt1_true_selection_pp,19.125,pp,outputs/tables/gt_eval_activation.csv,真值：直接差距中的选择偏差
+churn_label_days,19,天,outputs/tables/churn_model_metrics.csv,标签窗口 = 流失定义 k
+churn_n_test,16442,人,outputs/tables/churn_model_metrics.csv,测试快照人数（已剔除测试期内的召回实验参与者）
+churn_auc_logistic,0.831526,AUC,outputs/tables/churn_model_metrics.csv,测试快照 AUC（逻辑回归，选定模型；已剔除测试期内的召回实验参与者）
+churn_auc_hgb,0.827007,AUC,outputs/tables/churn_model_metrics.csv,测试快照 AUC（梯度提升树）
+churn_prauc_logistic,0.761646,PR-AUC,outputs/tables/churn_model_metrics.csv,测试快照 PR-AUC（逻辑回归）
+churn_brier_logistic,0.165704,Brier,outputs/tables/churn_model_metrics.csv,Brier 分数（越低越好）
+churn_brier_baseline,0.244539,Brier,outputs/tables/churn_model_metrics.csv,全猜基础率时的 Brier
+churn_max_calibration_gap_pp,3.93265,pp,outputs/tables/churn_model_metrics.csv,校准：10 组里最大偏差
+churn_base_rate_train,0.459129,比例,outputs/tables/churn_model_metrics.csv,训练集流失率
+churn_base_rate_test,0.426104,比例,outputs/tables/churn_model_metrics.csv,测试集流失率
+churn_top_decile_lift,2.004449,倍,outputs/tables/churn_decile_lift.csv,风险最高 10% 的流失率 / 平均
+churn_top_decile_rate,0.854103,比例,outputs/tables/churn_decile_lift.csv,风险最高 10% 的实际流失率
+churn_top3_decile_capture,0.542678,比例,outputs/tables/churn_decile_lift.csv,风险最高 30% 覆盖的流失者比例
+churn_rate_snapshot_0301,0.486543,比例,outputs/tables/churn_snapshot_base_rates.csv,标签窗口含大跌周的快照流失率
+churn_rate_snapshot_0401,0.412595,比例,outputs/tables/churn_snapshot_base_rates.csv,最后一个训练快照的流失率
+churn_test_exp_participants,2097,人,outputs/tables/churn_test_contamination.csv,测试快照里的召回实验参与者（已从评估中剔除）
+churn_test_exp_participant_share,0.113113,比例,outputs/tables/churn_test_contamination.csv,参与者占测试快照的比例
+churn_rate_exp_participants,0.614211,比例,outputs/tables/churn_test_contamination.csv,参与者的流失率（部分人收到了推送 + 券）
+churn_rate_non_participants,0.426104,比例,outputs/tables/churn_test_contamination.csv,非参与者的流失率
+churn_auc_logistic_incl_participants,0.822947,AUC,outputs/tables/churn_model_metrics_incl_participants.csv,敏感性：不剔除参与者时的测试 AUC（逻辑回归）
+gt4_drivers_recovered,5,个,outputs/tables/gt_eval_churn_summary.csv,真值对照：方向正确且显著的 GT4 驱动数
+gt4_drivers_total,5,个,outputs/tables/gt_eval_churn_summary.csv,真值对照：GT4 驱动总数
+exp_n_treatment,11470,人,outputs/tables/exp_srm.csv,实验组人数
+exp_n_control,11331,人,outputs/tables/exp_srm.csv,对照组人数
+exp_srm_p_value,0.3573,p,outputs/tables/exp_srm.csv,SRM 卡方检验 p 值（>0.001 不报警）
+exp_heterogeneity_p_value,2.078e-06,p,outputs/tables/exp_heterogeneity.csv,三层提升是否相同（Cochran Q）
+exp_coupon_cost_total,697.4715,USD,outputs/tables/exp_economics_14d.csv,券实际抵扣总额（活动成本）
+exp_roi_all,0.208712,比例,outputs/tables/exp_economics_14d.csv,全体：14 天增量净手续费 / 券成本。点估计；增量净手续费 95% CI 含 0，不能据此说券赚钱
+exp_launch_cost_per_returner_all,4.209973,USD/人,outputs/tables/exp_launch_plan.csv,全量发券：每多召回 1 人的券成本。基于各层点估计的推算（非实测）
+exp_launch_cost_per_returner_high_mid,3.955897,USD/人,outputs/tables/exp_launch_plan.csv,只发高/中层：每多召回 1 人的券成本。基于各层点估计的推算（非实测）
+exp_launch_returners_high_mid,281.568643,人,outputs/tables/exp_launch_plan.csv,只发高/中层：同等规模一波预计增量回流。基于各层点估计的推算（非实测）
+exp_launch_cost_high_mid,1113.856665,USD,outputs/tables/exp_launch_plan.csv,只发高/中层：同等规模一波预计券成本。基于各层点估计的推算（非实测）
+exp_launch_cost_all,1407.130159,USD,outputs/tables/exp_launch_plan.csv,全量发券：同等规模一波预计券成本。基于各层点估计的推算（非实测）
+exp_guard_net_fee_diff_all,0.012691,USD/人,outputs/tables/exp_guardrails.csv,护栏：人均净手续费差（实验 − 对照），点估计，CI 含 0
+exp_guard_net_fee_p_all,0.5272,p,outputs/tables/exp_guardrails.csv,护栏：人均净手续费差的 p 值
+exp_guard_withdraw_diff_all,-1.321588,USD/人,outputs/tables/exp_guardrails.csv,护栏：人均提现差（实验 − 对照），点估计，CI 含 0
+exp_guard_withdraw_diff_mid,0.868924,USD/人,outputs/tables/exp_guardrails.csv,护栏：中价值层人均提现差（显著为正，但同层人均净充值也增加）
+exp_45d_incr_net_fee_high,-0.230149,USD/人,outputs/tables/exp_economics_45d.csv,敏感性：45 天窗口高价值层人均增量净手续费。点估计，CI 含 0
+exp_mde_pp,5,pp,outputs/tables/exp_power.csv,事前约定的最小有意义提升；披露：它等于模拟器设计的真实提升（约 +5pp），不是由成本收益推出
+exp_baseline_high,0.173936,比例,outputs/tables/exp_power.csv,high：事前（04-30 伪实验）14 天自然回流率
+exp_n_required_high,1000,人,outputs/tables/exp_power.csv,high：按事前基线检测 +5pp 每组所需人数（+5pp = 模拟器设计的提升，见 exp_mde_pp）
+exp_return_control_high,0.187854,比例,outputs/tables/exp_tier_effects.csv,high：对照组 14 天回流率
+exp_return_treatment_high,0.241004,比例,outputs/tables/exp_tier_effects.csv,high：实验组 14 天回流率
+exp_uplift_high,5.314993,pp,outputs/tables/exp_tier_effects.csv,high：14 天回流提升（处理是推送 + 券的捆绑，没有只推送组，提升不能全部归给券）
+exp_uplift_high_ci_low,2.055281,pp,outputs/tables/exp_tier_effects.csv,high：95% CI 下限
+exp_uplift_high_ci_high,8.574706,pp,outputs/tables/exp_tier_effects.csv,high：95% CI 上限
+exp_p_holm_high,0.002808,p,outputs/tables/exp_tier_effects.csv,high：Holm 校正后 p 值
+exp_coupon_cost_high,427.4481,USD,outputs/tables/exp_economics_14d.csv,high：券成本
+exp_cost_per_treated_high,0.357697,USD/人,outputs/tables/exp_economics_14d.csv,high：人均券成本
+exp_incr_net_fee_per_treated_high,0.091504,USD/人,outputs/tables/exp_economics_14d.csv,high：14 天人均增量净手续费（已扣券）。点估计；95% CI 含 0
+exp_roi_high,0.255814,比例,outputs/tables/exp_economics_14d.csv,high：14 天增量净手续费 / 券成本。点估计；增量净手续费 95% CI 含 0
+exp_breakeven_uplift_vs_app_store_high,10.037959,pp,outputs/tables/exp_breakeven_uplift.csv,high：每多召回 1 人的券成本不超过应用商店 CAC 所需的最小提升（事后示意）
+exp_breakeven_uplift_vs_paid_social_high,4.94475,pp,outputs/tables/exp_breakeven_uplift.csv,high：每多召回 1 人的券成本不超过社媒投放 CAC 所需的最小提升（事后示意）
+gt5_true_uplift_high,5.021,pp,outputs/tables/gt_eval_experiment.csv,真值：high 真实提升
+gt5_abs_error_high,0.293993,pp,outputs/tables/gt_eval_experiment.csv,真值对照：high 估计误差
+exp_baseline_mid,0.075393,比例,outputs/tables/exp_power.csv,mid：事前（04-30 伪实验）14 天自然回流率
+exp_n_required_mid,566,人,outputs/tables/exp_power.csv,mid：按事前基线检测 +5pp 每组所需人数（+5pp = 模拟器设计的提升，见 exp_mde_pp）
+exp_return_control_mid,0.090184,比例,outputs/tables/exp_tier_effects.csv,mid：对照组 14 天回流率
+exp_return_treatment_mid,0.151247,比例,outputs/tables/exp_tier_effects.csv,mid：实验组 14 天回流率
+exp_uplift_mid,6.106342,pp,outputs/tables/exp_tier_effects.csv,mid：14 天回流提升（处理是推送 + 券的捆绑，没有只推送组，提升不能全部归给券）
+exp_uplift_mid_ci_low,3.560209,pp,outputs/tables/exp_tier_effects.csv,mid：95% CI 下限
+exp_uplift_mid_ci_high,8.652475,pp,outputs/tables/exp_tier_effects.csv,mid：95% CI 上限
+exp_p_holm_mid,8.441e-06,p,outputs/tables/exp_tier_effects.csv,mid：Holm 校正后 p 值
+exp_coupon_cost_mid,121.8362,USD,outputs/tables/exp_economics_14d.csv,mid：券成本
+exp_cost_per_treated_mid,0.098018,USD/人,outputs/tables/exp_economics_14d.csv,mid：人均券成本
+exp_incr_net_fee_per_treated_mid,0.001938,USD/人,outputs/tables/exp_economics_14d.csv,mid：14 天人均增量净手续费（已扣券）。点估计；95% CI 含 0
+exp_roi_mid,0.019768,比例,outputs/tables/exp_economics_14d.csv,mid：14 天增量净手续费 / 券成本。点估计；增量净手续费 95% CI 含 0
+exp_breakeven_uplift_vs_app_store_mid,2.750649,pp,outputs/tables/exp_breakeven_uplift.csv,mid：每多召回 1 人的券成本不超过应用商店 CAC 所需的最小提升（事后示意）
+exp_breakeven_uplift_vs_paid_social_mid,1.354984,pp,outputs/tables/exp_breakeven_uplift.csv,mid：每多召回 1 人的券成本不超过社媒投放 CAC 所需的最小提升（事后示意）
+gt5_true_uplift_mid,5.929,pp,outputs/tables/gt_eval_experiment.csv,真值：mid 真实提升
+gt5_abs_error_mid,0.177342,pp,outputs/tables/gt_eval_experiment.csv,真值对照：mid 估计误差
+exp_baseline_low,0.066924,比例,outputs/tables/exp_power.csv,low：事前（04-30 伪实验）14 天自然回流率
+exp_n_required_low,523,人,outputs/tables/exp_power.csv,low：按事前基线检测 +5pp 每组所需人数（+5pp = 模拟器设计的提升，见 exp_mde_pp）
+exp_return_control_low,0.054959,比例,outputs/tables/exp_tier_effects.csv,low：对照组 14 天回流率
+exp_return_treatment_low,0.057905,比例,outputs/tables/exp_tier_effects.csv,low：实验组 14 天回流率
+exp_uplift_low,0.29465,pp,outputs/tables/exp_tier_effects.csv,low：14 天回流提升（处理是推送 + 券的捆绑，没有只推送组，提升不能全部归给券）
+exp_uplift_low_ci_low,-0.381843,pp,outputs/tables/exp_tier_effects.csv,low：95% CI 下限
+exp_uplift_low_ci_high,0.971143,pp,outputs/tables/exp_tier_effects.csv,low：95% CI 上限
+exp_p_holm_low,0.3934,p,outputs/tables/exp_tier_effects.csv,low：Holm 校正后 p 值
+exp_coupon_cost_low,148.1872,USD,outputs/tables/exp_economics_14d.csv,low：券成本
+exp_cost_per_treated_low,0.016407,USD/人,outputs/tables/exp_economics_14d.csv,low：人均券成本
+exp_incr_net_fee_per_treated_low,0.007081,USD/人,outputs/tables/exp_economics_14d.csv,low：14 天人均增量净手续费（已扣券）。点估计；95% CI 不含 0（略高于 0，但人均不到 1 美分）
+exp_roi_low,0.431586,比例,outputs/tables/exp_economics_14d.csv,low：14 天增量净手续费 / 券成本。点估计；增量净手续费 95% CI 不含 0（略高于 0，但人均不到 1 美分）
+exp_breakeven_uplift_vs_app_store_low,0.460423,pp,outputs/tables/exp_breakeven_uplift.csv,low：每多召回 1 人的券成本不超过应用商店 CAC 所需的最小提升（事后示意）
+exp_breakeven_uplift_vs_paid_social_low,0.226807,pp,outputs/tables/exp_breakeven_uplift.csv,low：每多召回 1 人的券成本不超过社媒投放 CAC 所需的最小提升（事后示意）
+gt5_true_uplift_low,0,pp,outputs/tables/gt_eval_experiment.csv,真值：low 真实提升
+gt5_abs_error_low,0.29465,pp,outputs/tables/gt_eval_experiment.csv,真值对照：low 估计误差
+exp_uplift_all,1.375815,pp,outputs/tables/exp_tier_effects.csv,全体 14 天回流提升（处理是推送 + 券的捆绑，没有只推送组，提升不能全部归给券）
+exp_cost_per_incr_returner_high,6.729964,USD/人,outputs/tables/exp_economics_14d.csv,高价值层：每多召回 1 人的券成本（介于应用商店和社媒投放 CAC 之间）。只算券钱，不含推送和运营成本；回流者的长期价值未经验证，不能和新注册用户的 CAC 直接等价
+exp_cost_per_incr_returner_mid,1.605181,USD/人,outputs/tables/exp_economics_14d.csv,中价值层：每多召回 1 人的券成本（远低于付费渠道 CAC）。只算券钱，不含推送和运营成本；回流者的长期价值未经验证，不能和新注册用户的 CAC 直接等价
+exp_incr_net_fee_high_ci_low,-0.26928,USD/人,outputs/tables/exp_economics_14d.csv,高价值层增量净手续费 95% CI 下限
+exp_incr_net_fee_high_ci_high,0.452288,USD/人,outputs/tables/exp_economics_14d.csv,高价值层增量净手续费 95% CI 上限
+exp_holdout_waves_needed_10pct,25,波,outputs/tables/exp_holdout_plan.csv,10% 长期对照组：要测出与人均券成本相当的 45 天净手续费差，需要累计的发券波数
+exp_holdout_waves_needed_50pct,9,波,outputs/tables/exp_holdout_plan.csv,50/50 继续实验：同上所需波数
+kpi_watu_last_week_start,2026-06-22,日期,outputs/tables/dashboard_kpis.csv,最近一个完整周的周一（UTC）
+kpi_watu_last_week,4224,人,outputs/tables/dashboard_kpis.csv,北极星：最近一个完整周的 WATU（周活跃交易用户）
+kpi_watu_prev_week,4184,人,outputs/tables/dashboard_kpis.csv,上一个完整周的 WATU
+kpi_watu_wow_change_pct,0.956023,%,outputs/tables/dashboard_kpis.csv,WATU 周环比
+kpi_watu_first_full_week,604,人,outputs/tables/dashboard_kpis.csv,第一个完整周的 WATU（起点）
+kpi_wau_last_week,12958,人,outputs/tables/dashboard_kpis.csv,最近一个完整周的 WAU
+kpi_watu_to_wau_last_week,0.326,比例,outputs/tables/dashboard_kpis.csv,最近一个完整周 WATU / WAU
+kpi_net_fee_last_week,25103.83,USD,outputs/tables/dashboard_kpis.csv,最近一个完整周净手续费收入
+kpi_net_fee_per_watu_last_week,5.943,USD/人,outputs/tables/dashboard_kpis.csv,最近一个完整周每个 WATU 的净手续费
+kpi_registered_users,59462,人,outputs/tables/dashboard_kpis.csv,半年内完成注册的用户数
+kpi_d1_retention_all,0.3523,比例,outputs/tables/dashboard_kpis.csv,全体注册用户 D1 留存
+kpi_d7_retention_all,0.1841,比例,outputs/tables/dashboard_kpis.csv,全体注册用户 D7 留存
+kpi_d30_retention_all,0.0929,比例,outputs/tables/dashboard_kpis.csv,全体注册用户 D30 留存
+kpi_funnel_started,64498,人,outputs/tables/dashboard_kpis.csv,激活漏斗：开始注册人数（7 天窗口观察满）
+kpi_funnel_start_to_deposit,0.2439,比例,outputs/tables/dashboard_kpis.csv,开始注册 → 7 天内首充
+kpi_funnel_wallet_to_deposit,0.2882,比例,outputs/tables/dashboard_kpis.csv,建好钱包 → 首充（漏斗里流失最多的一步）
+kpi_funnel_start_to_trade,0.1134,比例,outputs/tables/dashboard_kpis.csv,开始注册 → 7 天内首笔交易
+kpi_dau_max,4330,人,outputs/tables/dashboard_kpis.csv,半年内单日 DAU 最高值
+cac_referral,4.466861,USD/人,outputs/tables/channel_ltv_cac_90d.csv,referral：每个注册用户的 CAC（90 天 cohort）
+ltv90_referral,9.808492,USD/人,outputs/tables/channel_ltv_cac_90d.csv,referral：90 天人均净手续费
+d30_referral,0.126631,比例,outputs/tables/channel_ltv_cac_90d.csv,referral：D30 留存
+ltv_ret_m1_referral,1,比例,outputs/tables/ltv_monthly_by_channel.csv,referral：注册后第 1 个月（每月 30 天）打开过 App 的比例
+ltv_fee_active_m1_referral,4.071102,USD/人,outputs/tables/ltv_monthly_by_channel.csv,referral：第 1 个月每个活跃用户的净手续费
+ltv_ret_m2_referral,0.477954,比例,outputs/tables/ltv_monthly_by_channel.csv,referral：注册后第 2 个月（每月 30 天）打开过 App 的比例
+ltv_fee_active_m2_referral,6.615703,USD/人,outputs/tables/ltv_monthly_by_channel.csv,referral：第 2 个月每个活跃用户的净手续费
+ltv_ret_m3_referral,0.389065,比例,outputs/tables/ltv_monthly_by_channel.csv,referral：注册后第 3 个月（每月 30 天）打开过 App 的比例
+ltv_fee_active_m3_referral,6.619423,USD/人,outputs/tables/ltv_monthly_by_channel.csv,referral：第 3 个月每个活跃用户的净手续费
+ltv_ret_m1_kol,1,比例,outputs/tables/ltv_monthly_by_channel.csv,kol：注册后第 1 个月（每月 30 天）打开过 App 的比例
+ltv_fee_active_m1_kol,8.858426,USD/人,outputs/tables/ltv_monthly_by_channel.csv,kol：第 1 个月每个活跃用户的净手续费
+ltv_ret_m2_kol,0.593962,比例,outputs/tables/ltv_monthly_by_channel.csv,kol：注册后第 2 个月（每月 30 天）打开过 App 的比例
+ltv_fee_active_m2_kol,11.662237,USD/人,outputs/tables/ltv_monthly_by_channel.csv,kol：第 2 个月每个活跃用户的净手续费
+ltv_ret_m3_kol,0.46642,比例,outputs/tables/ltv_monthly_by_channel.csv,kol：注册后第 3 个月（每月 30 天）打开过 App 的比例
+ltv_fee_active_m3_kol,11.588335,USD/人,outputs/tables/ltv_monthly_by_channel.csv,kol：第 3 个月每个活跃用户的净手续费
+cac_app_store,3.563445,USD/人,outputs/tables/channel_ltv_cac_90d.csv,app_store_search：每个注册用户的 CAC（90 天 cohort）
+ltv90_app_store,7.103453,USD/人,outputs/tables/channel_ltv_cac_90d.csv,app_store_search：90 天人均净手续费
+d30_app_store,0.11175,比例,outputs/tables/channel_ltv_cac_90d.csv,app_store_search：D30 留存
+ltv_ret_m1_app_store,1,比例,outputs/tables/ltv_monthly_by_channel.csv,app_store_search：注册后第 1 个月（每月 30 天）打开过 App 的比例
+ltv_fee_active_m1_app_store,2.95673,USD/人,outputs/tables/ltv_monthly_by_channel.csv,app_store_search：第 1 个月每个活跃用户的净手续费
+ltv_ret_m2_app_store,0.473999,比例,outputs/tables/ltv_monthly_by_channel.csv,app_store_search：注册后第 2 个月（每月 30 天）打开过 App 的比例
+ltv_fee_active_m2_app_store,4.72573,USD/人,outputs/tables/ltv_monthly_by_channel.csv,app_store_search：第 2 个月每个活跃用户的净手续费
+ltv_ret_m3_app_store,0.369329,比例,outputs/tables/ltv_monthly_by_channel.csv,app_store_search：注册后第 3 个月（每月 30 天）打开过 App 的比例
+ltv_fee_active_m3_app_store,5.162688,USD/人,outputs/tables/ltv_monthly_by_channel.csv,app_store_search：第 3 个月每个活跃用户的净手续费
+ltv_ret_m1_airdrop,1,比例,outputs/tables/ltv_monthly_by_channel.csv,airdrop_campaign：注册后第 1 个月（每月 30 天）打开过 App 的比例
+ltv_fee_active_m1_airdrop,0.770986,USD/人,outputs/tables/ltv_monthly_by_channel.csv,airdrop_campaign：第 1 个月每个活跃用户的净手续费
+ltv_ret_m2_airdrop,0.289668,比例,outputs/tables/ltv_monthly_by_channel.csv,airdrop_campaign：注册后第 2 个月（每月 30 天）打开过 App 的比例
+ltv_fee_active_m2_airdrop,2.002906,USD/人,outputs/tables/ltv_monthly_by_channel.csv,airdrop_campaign：第 2 个月每个活跃用户的净手续费
+ltv_ret_m3_airdrop,0.212041,比例,outputs/tables/ltv_monthly_by_channel.csv,airdrop_campaign：注册后第 3 个月（每月 30 天）打开过 App 的比例
+ltv_fee_active_m3_airdrop,2.582352,USD/人,outputs/tables/ltv_monthly_by_channel.csv,airdrop_campaign：第 3 个月每个活跃用户的净手续费
+ltv_ret_m1_paid_social,1,比例,outputs/tables/ltv_monthly_by_channel.csv,paid_social：注册后第 1 个月（每月 30 天）打开过 App 的比例
+ltv_fee_active_m1_paid_social,2.524804,USD/人,outputs/tables/ltv_monthly_by_channel.csv,paid_social：第 1 个月每个活跃用户的净手续费
+ltv_ret_m2_paid_social,0.423202,比例,outputs/tables/ltv_monthly_by_channel.csv,paid_social：注册后第 2 个月（每月 30 天）打开过 App 的比例
+ltv_fee_active_m2_paid_social,4.681081,USD/人,outputs/tables/ltv_monthly_by_channel.csv,paid_social：第 2 个月每个活跃用户的净手续费
+ltv_ret_m3_paid_social,0.330394,比例,outputs/tables/ltv_monthly_by_channel.csv,paid_social：注册后第 3 个月（每月 30 天）打开过 App 的比例
+ltv_fee_active_m3_paid_social,4.401729,USD/人,outputs/tables/ltv_monthly_by_channel.csv,paid_social：第 3 个月每个活跃用户的净手续费
+exp_tier_n_treatment_high,1195,人,outputs/tables/exp_tier_effects.csv,high：实验组人数
+exp_tier_n_control_high,1235,人,outputs/tables/exp_tier_effects.csv,high：对照组人数
+exp_incr_gross_fee_per_treated_high,0.449201,USD/人,outputs/tables/exp_economics_14d.csv,high：14 天人均增量毛手续费（未扣券）。点估计，只用来演示计算器；收入端 CI 见 exp_incr_net_fee_*
+exp_tier_n_treatment_mid,1243,人,outputs/tables/exp_tier_effects.csv,mid：实验组人数
+exp_tier_n_control_mid,1253,人,outputs/tables/exp_tier_effects.csv,mid：对照组人数
+exp_incr_gross_fee_per_treated_mid,0.099955,USD/人,outputs/tables/exp_economics_14d.csv,mid：14 天人均增量毛手续费（未扣券）。点估计，只用来演示计算器；收入端 CI 见 exp_incr_net_fee_*
+exp_tier_n_treatment_low,9032,人,outputs/tables/exp_tier_effects.csv,low：实验组人数
+exp_tier_n_control_low,8843,人,outputs/tables/exp_tier_effects.csv,low：对照组人数
+exp_incr_gross_fee_per_treated_low,0.023488,USD/人,outputs/tables/exp_economics_14d.csv,low：14 天人均增量毛手续费（未扣券）。点估计，只用来演示计算器；收入端 CI 见 exp_incr_net_fee_*
+incident_app_version,3.2.0,版本,outputs/tables/incident_detection.csv,下钻定位到的版本号
+incident_error_code,SMS_OTP_TIMEOUT,错误码,outputs/tables/incident_detection.csv,事故窗口新出现的错误码
+gt2_true_completion_rate_window,0.586273,比例,outputs/tables/gt_eval_incident_impact.csv,真值：事故窗口注册完成率
+gt2_true_d1_registered_window,0.211382,比例,outputs/tables/gt_eval_incident_impact.csv,真值：事故窗口注册成功者 D1
+gt2_true_d1_registered_baseline,0.352015,比例,outputs/tables/gt_eval_incident_impact.csv,真值：基线注册成功者 D1
+gt1_true_naive_gap_pp,28.305,pp,outputs/tables/gt_eval_activation.csv,真值：aha 组与其他人的直接 D30 差距
+excel_decay_referral,0.814022,比例,outputs/tables/excel_ltv_summary.csv,referral：第 4 个月起活跃率的月衰减（默认 = 第 3 月 ÷ 第 2 月活跃率，外推假设）
+excel_ltv12_cac_referral,4.323358,倍,outputs/tables/excel_ltv_summary.csv,referral：12 个月 LTV / CAC。第 4 个月起是外推（假设），不是实测
+excel_payback_month_referral,2,月,outputs/tables/excel_ltv_summary.csv,referral：累计 LTV ≥ CAC 的月份。≤ 3 为实测窗口内回本；> 3 依赖外推假设
+excel_decay_kol,0.785269,比例,outputs/tables/excel_ltv_summary.csv,kol：第 4 个月起活跃率的月衰减（默认 = 第 3 月 ÷ 第 2 月活跃率，外推假设）
+excel_ltv12_cac_kol,3.869746,倍,outputs/tables/excel_ltv_summary.csv,kol：12 个月 LTV / CAC。第 4 个月起是外推（假设），不是实测
+excel_payback_month_kol,2,月,outputs/tables/excel_ltv_summary.csv,kol：累计 LTV ≥ CAC 的月份。≤ 3 为实测窗口内回本；> 3 依赖外推假设
+excel_decay_app_store,0.779177,比例,outputs/tables/excel_ltv_summary.csv,app_store_search：第 4 个月起活跃率的月衰减（默认 = 第 3 月 ÷ 第 2 月活跃率，外推假设）
+excel_ltv12_cac_app_store,3.681595,倍,outputs/tables/excel_ltv_summary.csv,app_store_search：12 个月 LTV / CAC。第 4 个月起是外推（假设），不是实测
+excel_payback_month_app_store,2,月,outputs/tables/excel_ltv_summary.csv,app_store_search：累计 LTV ≥ CAC 的月份。≤ 3 为实测窗口内回本；> 3 依赖外推假设
+excel_decay_airdrop,0.732014,比例,outputs/tables/excel_ltv_summary.csv,airdrop_campaign：第 4 个月起活跃率的月衰减（默认 = 第 3 月 ÷ 第 2 月活跃率，外推假设）
+excel_ltv12_cac_airdrop,2.467425,倍,outputs/tables/excel_ltv_summary.csv,airdrop_campaign：12 个月 LTV / CAC。第 4 个月起是外推（假设），不是实测
+excel_payback_month_airdrop,2,月,outputs/tables/excel_ltv_summary.csv,airdrop_campaign：累计 LTV ≥ CAC 的月份。≤ 3 为实测窗口内回本；> 3 依赖外推假设
+excel_decay_paid_social,0.7807,比例,outputs/tables/excel_ltv_summary.csv,paid_social：第 4 个月起活跃率的月衰减（默认 = 第 3 月 ÷ 第 2 月活跃率，外推假设）
+excel_ltv12_cac_paid_social,1.462516,倍,outputs/tables/excel_ltv_summary.csv,paid_social：12 个月 LTV / CAC。第 4 个月起是外推（假设），不是实测
+excel_payback_month_paid_social,5,月,outputs/tables/excel_ltv_summary.csv,paid_social：累计 LTV ≥ CAC 的月份。≤ 3 为实测窗口内回本；> 3 依赖外推假设
+excel_crosscheck_n_checks,44,项,outputs/tables/excel_crosscheck_summary.csv,交叉校验页的检查项数
+excel_crosscheck_n_consistent,44,项,outputs/tables/excel_crosscheck_summary.csv,Excel 公式结果 = Python 参考模型结果的项数（相对误差 ≤ 1e-9）
+excel_crosscheck_n_linked,26,项,outputs/tables/excel_crosscheck_summary.csv,其中能对上 notebook 分析结果（key_numbers）的项数（输入四舍五入到 6 位小数，相对误差 ≤ 1e-4）

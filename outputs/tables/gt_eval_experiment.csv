@@ -1,0 +1,4 @@
+value_tier,uplift_pp,ci_low_pp,ci_high_pp,true_uplift_pp,designed_uplift_pp,abs_error_pp,true_in_ci
+high,5.314993,2.055281,8.574706,5.021,5.0,0.293993,True
+mid,6.106342,3.560209,8.652475,5.929,5.0,0.177342,True
+low,0.29465,-0.381843,0.971143,0.0,0.0,0.29465,True

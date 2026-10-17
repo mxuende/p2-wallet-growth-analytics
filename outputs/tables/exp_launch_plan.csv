@@ -1,0 +1,3 @@
+plan,tiers,users_targeted,expected_incremental_returners,expected_coupon_cost_usd,cost_per_incremental_returner_usd
+all_tiers,high+mid+low,22801,334.237356,1407.130159,4.209973
+high_mid_only,high+mid,4926,281.568643,1113.856665,3.955897

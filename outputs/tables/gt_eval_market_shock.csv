@@ -1,0 +1,6 @@
+item,estimate,truth,abs_error
+start_date,2026-03-09,2026-03-09,0.0
+end_date,2026-03-15,2026-03-15,0.0
+dau_change_pct,-30.96,-30.96,0.0
+deposit_tx_per_dau_change_pct,-46.86,-46.86,0.0
+withdraw_tx_per_dau_change_pct,152.91,152.91,0.0

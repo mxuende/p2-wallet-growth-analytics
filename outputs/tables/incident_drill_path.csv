@@ -1,0 +1,6 @@
+level,dimension,value,n_baseline,n_window,rate_baseline,rate_window,change_pp,lost_users
+0 整体,all,全体新用户,9013,3520,0.329968,0.278977,-5.099055,179.486741
+1 系统,device_os,Android,5771,2233,0.321955,0.233766,-8.818837,196.924623
+1 系统,device_os,iOS,3242,1287,0.344232,0.35742,1.31884,-16.973473
+2 注册方式（Android 内）,signup_method,phone,2985,1160,0.306868,0.139655,-16.72125,193.966499
+2 注册方式（Android 内）,signup_method,email,2786,1073,0.338119,0.335508,-0.261125,2.801866

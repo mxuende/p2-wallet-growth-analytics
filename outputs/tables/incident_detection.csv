@@ -1,0 +1,2 @@
+start,end,n_alert_days,min_z,device_os,signup_method,app_version,funnel_step,error_code,matched_release
+2026-04-08,2026-04-18,11,-13.604869,Android,phone,3.2.0,otp_sent → otp_verified,SMS_OTP_TIMEOUT,Android v3.2.0 @ 2026-04-08 10:00

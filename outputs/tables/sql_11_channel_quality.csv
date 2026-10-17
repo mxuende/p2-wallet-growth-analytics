@@ -1,0 +1,7 @@
+channel,started_signups,registered_users,cac_per_registered_usd,d1_retention,d7_retention,d30_retention,net_deposit_30d_per_user_usd,fee_rev_30d_per_user_usd,fee_rev_90d_per_user_usd,ltv30_to_cac,ltv90_to_cac
+airdrop_campaign,21812,19411,1.346,0.2693,0.117,0.0475,123.17,0.793,1.908,0.589,1.417
+organic,13453,11916,0.0,0.4011,0.2241,0.119,578.35,3.9,8.63,,
+app_store_search,10705,9537,3.59,0.3859,0.2144,0.1136,510.92,3.196,7.127,0.89,1.985
+paid_social,10215,9069,7.328,0.36,0.187,0.0955,380.64,2.627,5.817,0.358,0.794
+referral,6832,6061,4.515,0.391,0.2256,0.1196,580.68,3.851,9.776,0.853,2.165
+kol,3911,3468,10.081,0.47,0.2672,0.1763,1213.16,9.262,20.997,0.919,2.083

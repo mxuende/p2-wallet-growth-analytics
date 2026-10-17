@@ -1,0 +1,5 @@
+segment,n_treatment,n_control,share_treatment,chi2,p_value,srm_flag
+all,11470,11331,0.503048,0.847375,0.3573,False
+high,1195,1235,0.49177,0.658436,0.4171,False
+mid,1243,1253,0.497997,0.040064,0.8414,False
+low,9032,8843,0.505287,1.998378,0.1575,False

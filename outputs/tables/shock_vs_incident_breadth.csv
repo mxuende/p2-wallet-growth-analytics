@@ -1,0 +1,4 @@
+event,metric,n_segments,n_significant_drop,share_significant_drop,min_change,max_change
+market_shock_week,DAU 变化 %,14,14,1.0,-42.897014,-22.786833
+market_shock_week_cells,新用户 D1/开始注册 变化 pp,4,3,0.75,-9.077932,-5.773579
+app_release_incident,新用户 D1/开始注册 变化 pp,4,1,0.25,-16.72125,1.401383

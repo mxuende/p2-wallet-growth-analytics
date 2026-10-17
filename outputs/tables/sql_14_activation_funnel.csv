@@ -1,0 +1,7 @@
+step_no,step_name,users,pct_of_step1,step_conversion,dropoff
+1,register_start,64498,1.0,,
+2,otp_verified,59004,0.9148,0.9148,5494
+3,register_complete,57260,0.8878,0.9704,1744
+4,wallet_created,54585,0.8463,0.9533,2675
+5,first_deposit,15730,0.2439,0.2882,38855
+6,first_trade,7313,0.1134,0.4649,8417

@@ -1,0 +1,5 @@
+metric,estimate,truth,abs_error_pp
+completion_rate_baseline,0.872697,0.873282,0.058511
+completion_rate_window,0.613793,0.586273,2.752046
+d1_per_registered_baseline,0.351631,0.352015,0.038388
+d1_per_registered_window,0.227528,0.211382,1.614598

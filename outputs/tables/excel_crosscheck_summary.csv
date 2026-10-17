@@ -1,0 +1,4 @@
+metric,value,note
+n_checks,44,交叉校验页的检查项数
+n_consistent,44,Excel 公式结果 = Python 参考模型结果的项数
+n_linked,26,其中能对上 notebook 分析结果（key_numbers）的项数

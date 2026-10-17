@@ -1,0 +1,3 @@
+model,model_cn,n_test,auc,pr_auc,brier,brier_baseline,max_calibration_gap_pp,base_rate_train,base_rate_test,mean_pred_test,label_days
+logistic,逻辑回归（基线）,18539,0.822947,0.762984,0.17093,0.247231,4.010309,0.459129,0.447381,0.454866,19
+hist_gbdt,梯度提升树 HistGradientBoosting,18539,0.81844,0.755132,0.173793,0.247231,7.706549,0.459129,0.447381,0.47111,19

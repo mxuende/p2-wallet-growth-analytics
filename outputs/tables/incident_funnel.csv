@@ -1,0 +1,5 @@
+step,rate_baseline,rate_window,change_pp
+register_start → otp_sent,0.951759,0.962069,1.031017
+otp_sent → otp_verified,0.94685,0.657706,-28.914361
+otp_verified → register_complete,0.968401,0.970027,0.162576
+register_complete → D1 活跃,0.351631,0.227528,-12.410339

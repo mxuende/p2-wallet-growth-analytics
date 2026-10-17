@@ -1,0 +1,6 @@
+gt_driver,gt_logit_effect_on_activity,feature,expected_sign,coef,p_value,permutation_rank,recovered,meaning
+inactivity_gap,-0.65,days_since_open,1,0.488426,5.499e-70,1,True,越久没打开 → 越容易流失
+biometric_not_enabled,-0.35,bio_enabled,-1,-0.587178,8.855e-89,5,True,开了生物识别 → 更不容易流失
+bridge_failure,-0.6,failed_bridge_total,1,0.356573,0.0003316,13,True,跨链失败越多 → 越容易流失
+fee_shock,-0.35,max_cost_ratio,1,0.450923,0.001599,15,True,单笔成本占比越高 → 越容易流失
+net_worth_decline,-0.4,nw_change_14d,-1,-0.223619,0.0001419,14,True,净值跌得越多（变化越负）→ 越容易流失

@@ -1,0 +1,4 @@
+value_tier,baseline_return_rate,mde_pp,n_required_per_arm,n_control,n_treatment,achievable_mde_pp,enough_power
+high,0.173936,5.0,1000,1235,1195,4.55371,True
+mid,0.075393,5.0,566,1253,1243,3.240032,True
+low,0.066924,5.0,523,8843,9032,1.091671,True

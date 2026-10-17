@@ -1,0 +1,6 @@
+channel,estimate,d30_retention,truth,d30_retention_pct,abs_error,rank_estimate,rank_truth
+referral,2.195836,0.126631,2.187,11.957,0.008836,1,1
+kol,2.118232,0.179298,2.103,17.626,0.015232,2,2
+app_store_search,1.993423,0.11175,2.003,11.358,0.009577,3,3
+airdrop_campaign,1.417902,0.045099,1.425,4.747,0.007098,4,4
+paid_social,0.823922,0.085847,0.804,9.553,0.019922,5,5

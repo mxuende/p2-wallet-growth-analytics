@@ -1,0 +1,5 @@
+segment,users,user_share,avg_recency_days,avg_frequency,avg_monetary_usd,fee_share
+hibernating,8816,0.3837,90.7,1.8,541.0,0.0104
+champions,6268,0.2728,10.1,12.4,16577.0,0.8098
+new_or_light,4237,0.1844,12.7,1.9,1143.0,0.0115
+at_risk,3653,0.159,70.3,8.1,6893.0,0.1684

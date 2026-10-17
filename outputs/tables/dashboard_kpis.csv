@@ -1,0 +1,18 @@
+kpi,value,week_start,source_table,definition
+watu_last_week,4224,2026-06-22,sql_03_weekly_north_star.csv,北极星：最近一个完整周的 WATU（周活跃交易用户）
+watu_prev_week,4184,,sql_03_weekly_north_star.csv,上一个完整周的 WATU
+watu_wow_change_pct,0.956023,,sql_03_weekly_north_star.csv,WATU 周环比（%）
+watu_first_full_week,604,,sql_03_weekly_north_star.csv,第一个完整周的 WATU（起点）
+wau_last_week,12958,2026-06-22,sql_03_weekly_north_star.csv,最近一个完整周的 WAU（周活跃）
+watu_to_wau_last_week,0.326,,sql_03_weekly_north_star.csv,最近一个完整周 WATU / WAU
+net_fee_last_week,25103.83,2026-06-22,sql_03_weekly_north_star.csv,最近一个完整周净手续费收入（USD）
+net_fee_per_watu_last_week,5.943,2026-06-22,sql_03_weekly_north_star.csv,最近一个完整周每个 WATU 的净手续费（USD）
+registered_users,59462,,sql_07_cohort_retention.csv,半年内完成注册的用户数
+d1_retention_all,0.3523,,sql_07_cohort_retention.csv,全体注册用户 D1 留存（只含观察满 1 天的人）
+d7_retention_all,0.1841,,sql_07_cohort_retention.csv,全体注册用户 D7 留存（只含观察满 7 天的人）
+d30_retention_all,0.0929,,sql_07_cohort_retention.csv,全体注册用户 D30 留存（只含观察满 30 天的人）
+funnel_started,64498,,sql_14_activation_funnel.csv,激活漏斗第 1 步：开始注册（7 天窗口观察满）
+funnel_start_to_deposit,0.2439,,sql_14_activation_funnel.csv,开始注册 → 7 天内首充
+funnel_wallet_to_deposit,0.2882,,sql_14_activation_funnel.csv,建好钱包 → 首充（漏斗里流失最多的一步）
+funnel_start_to_trade,0.1134,,sql_14_activation_funnel.csv,开始注册 → 7 天内首笔交易
+dau_max,4330,,sql_02_daily_kpi.csv,半年内单日 DAU 最高值

@@ -1,0 +1,5 @@
+dimension,value,n_baseline,n_window,rate_baseline,rate_window,change_pp,lost_users,ci_low_pp,ci_high_pp,significant_drop
+segment,Android / email,2677,475,0.333956,0.246316,-8.764013,41.629062,-13.030793,-4.497233,True
+segment,Android / phone,2812,501,0.298364,0.207585,-9.077932,45.480441,-13.011441,-5.144424,True
+segment,iOS / email,1700,301,0.363529,0.275748,-8.77819,26.422353,-14.3204,-3.23598,True
+segment,iOS / phone,1503,251,0.3167,0.258964,-5.773579,14.491683,-11.681263,0.134105,False

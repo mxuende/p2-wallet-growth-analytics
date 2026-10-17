@@ -1,0 +1,4 @@
+scenario,efficiency,moved_budget_per_30d_usd,from_ltv_to_cac,target_ltv_to_cac_weighted,net_fee_90d_change_per_30d_budget_usd,break_even_efficiency
+边际回报 = 平均的 100%,1.0,5083.371196,0.823922,2.095409,6463.439393,0.393204
+边际回报 = 平均的 70%,0.7,5083.371196,0.823922,2.095409,3267.916705,0.393204
+边际回报 = 平均的 50%,0.5,5083.371196,0.823922,2.095409,1137.568246,0.393204
